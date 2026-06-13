@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - Demon Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <main class="container auth-container" style="max-width: 600px;">
+    <article>
+      <h1>Criar Conta</h1>
+      <p style="text-align: center; margin-bottom: 2rem; color: var(--pico-muted-color);">Junte-se à nossa rede social</p>
+      
+      <form action="feed.html" method="GET">
+        <div class="grid">
+          <label for="nome">
+            Nome
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+          </label>
+          <label for="email">
+            E-mail
+            <input type="email" id="email" name="email" placeholder="Seu e-mail principal" required>
+          </label>
+        </div>
+        
+        <label for="username">
+          Usuário
+          <input type="text" id="username" name="username" placeholder="@seu_usuario" required>
+        </label>
+        
+        <div class="grid">
+          <label for="senha">
+            Senha
+            <input type="password" id="senha" name="senha" placeholder="Sua senha" required>
+          </label>
+          <label for="confirmar_senha">
+            Confirmação de senha
+            <input type="password" id="confirmar_senha" name="confirmar_senha" placeholder="Confirme sua senha" required>
+          </label>
+        </div>
+        
+        <div class="grid">
+          <fieldset>
+            <legend>Gênero</legend>
+            <label for="masculino">
+              <input type="radio" id="masculino" name="genero" value="masculino" required>
+              Masculino
+            </label>
+            <label for="feminino">
+              <input type="radio" id="feminino" name="genero" value="feminino" required>
+              Feminino
+            </label>
+            <label for="outro">
+              <input type="radio" id="outro" name="genero" value="outro" required>
+              Outro
+            </label>
+          </fieldset>
+          
+          <label for="data_nascimento">
+            Data de Nascimento
+            <input type="date" id="data_nascimento" name="data_nascimento" required>
+          </label>
+        </div>
+        
+        <button type="submit" style="border-radius: 9999px; margin-top: 1rem;">Cadastrar</button>
+      </form>
+      
+      <div style="text-align: center; font-size: 0.875rem; margin-top: 1rem;">
+        <a href="index.html" role="button" class="outline" style="border-radius: 9999px; width: 100%;">Já possuo uma conta</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Demon Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+  <main class="container auth-container">
+    <article>
+      <h1>Demon Home</h1>
+      <p style="text-align: center; margin-bottom: 2rem; color: var(--pico-muted-color);">Faça login para continuar</p>
+
+      <form action="feed.html" method="GET">
+        <label for="email">
+          E-mail
+          <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+        </label>
+
+        <label for="password">
+          Senha
+          <input type="password" id="password" name="password" placeholder="Sua senha" required>
+        </label>
+
+        <button type="submit" style="border-radius: 9999px;">Entrar</button>
+      </form>
+
+      <div style="display: flex; justify-content: space-between; font-size: 0.875rem; margin-top: 1rem;">
+        <a href="cadastro.html">Criar novo usuário</a>
+        <a href="#">Esqueceu sua senha?</a>
+      </div>
+    </article>
+  </main>
+</body>
+
+</html>
